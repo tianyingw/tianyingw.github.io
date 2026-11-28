@@ -9,7 +9,8 @@ title: Teaching
     Google for Education Certified Educator Level 2
   </a>
   credential.
-</p>
+</p> I also completed CSU's Mentor Well Program and serve on the faculty committee of the Graduate Center for Inclusive Mentoring.
+
 
 If you have any questions, comments, or suggestions, you are more than welcome to let me know by filling out this (anonymous) [survey](https://forms.gle/DKevoT48aB4gczhq6) or [scheduling an appointment](mailto:Tianying.Wang@colostate.edu) for my office hour.
 
