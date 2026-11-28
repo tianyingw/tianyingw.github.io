@@ -19,7 +19,7 @@ If you have any questions, comments, or suggestions, you are more than welcome t
 ------------------------------------------------------
 
 - **STAR 511: Design and Data Analysis for Researchers I** (Fall 2023, Spring 2024, Fall 2024, Spring 2025)
-  - Graduate-level;
+  - Graduate-level interdisciplinary course serving students across 6 colleges and 35 graduate majors;
   - Probability distributions, inferences about population mean and variances, multiple comparisons, categorical data analysis, linear regression and correlation, etc.
 
 - **STAT 341: Statistical Data Analysis I** (Fall 2025, Fall 2026)
