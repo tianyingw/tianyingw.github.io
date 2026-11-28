@@ -9,30 +9,15 @@ title: About me
 
 
 
-
-### Research Interests
-
-- Quantile methods and distribution-sensitive inference for weak signals and heterogeneous associations
-- Statistical genetics and functional genomics
-- Measurement error, missing data, and data fusion across studies and populations
-- Robust statistical learning and uncertainty quantification under distribution shift
-- High-dimensional and semiparametric inference
-
-
-
-### Employment
+### Appointments
 
    - 2023-Now, Assistant Professor, _Department of Statistics, Colorado State University_
-        
-   - 2020-2023, Assistant Professor, _Center for Statistical Science, Tsinghua University_
-     
-
-### Affiliations and Courtesy Appointments
-
+             
    - 2024-Now, Faculty Affiliate, _Data Science Research Institute, Colorado State University_
      
    - 2024-Now, Adjoint Assistant Professor (courtesy appointment), _Department of Biostatistics and Informatics, Colorado School of Public Health_
      
+   - 2020-2023, Assistant Professor, _Center for Statistical Science, Tsinghua University_
 
 ### Education and Training
 
@@ -47,7 +32,8 @@ title: About me
    - _B.S. (2010-2014)_, School of Statistics, Renmin University of China
 
 ### Selected Funding
-* **NIH/NIA R01** (1R01AG102573), *Uncovering Nonlinear Genetic Architectures in Alzheimer's Disease Cellular Pathogenesis*, Sole PI, 2026–2031 ([CSU News](https://natsci.source.colostate.edu/early-career-csu-statisticians-receive-6m-in-nih-grants-for-alzheimers-and-microbiome-research/)).
+* **NIH/NIA R01** (1R01AG102573), *Uncovering Nonlinear Genetic Architectures in Alzheimer's Disease Cellular Pathogenesis*, Sole PI, approximately $4M total costs, 2026–2031 ([CSU News](https://natsci.source.colostate.edu/early-career-csu-statisticians-receive-6m-in-nih-grants-for-alzheimers-and-microbiome-research/)).
+
 
 ### Selected Honors and Awards
 * First Place, ARISE Webinar Series, ASA Statistics and Data Science in Aging Interest Group, 2025.
@@ -63,11 +49,6 @@ title: About me
 - **Member**, Student Paper Competition Committee, ASA Section on Statistical Learning and Data Science (SLDS), 2026.
 - **Member (incoming)**, Council of Sections Fiscal Oversight Committee, ASA, 2027-2029.
   
-
-### Selected Educational Certifications
-
-  - [Google Certified Educator Level 1](https://edu.google.accredible.com/23cefe62-34e0-4ed7-8b61-c216ea85f68d#acc.j9zmElsr), Google for Education, 2026.
-  - [Google Certified Educator Level 2](https://edu.google.accredible.com/4a6f6c74-6b48-4420-b983-0d93a9dcb54e#acc.VeFT0RaX), Google for Education, 2026.
 
 
 ### Fun Facts
