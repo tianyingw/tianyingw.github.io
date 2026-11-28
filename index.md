@@ -17,7 +17,7 @@ Colorado 80523-1877
    
 **Email:** Tianying[dot]Wang[at]colostate.edu
 
-<!-- [**My CV**](https://www.dropbox.com/sh/tjlmphpz7tybul5/AADbXrHlG6sDT_I_NBxztfU9a?dl=0) -->
+[**My CV**](/Tianying_Wang_CV_Public.pdf)
 
 I develop statistical methods for trustworthy learning and inference. My work focuses on detecting weak signals, characterizing heterogeneous associations, and combining data across studies with missing variables and measurement error. My current applications focus on statistical genetics and functional genomics, particularly brain aging and Alzheimer's disease.
 
