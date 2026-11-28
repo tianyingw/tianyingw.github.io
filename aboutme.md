@@ -35,12 +35,6 @@ title: About me
 * **NIH/NIA R01** (1R01AG102573), *Uncovering Nonlinear Genetic Architectures in Alzheimer's Disease Cellular Pathogenesis*, Sole PI, approximately $4M total costs, 2026–2031 ([CSU News](https://natsci.source.colostate.edu/early-career-csu-statisticians-receive-6m-in-nih-grants-for-alzheimers-and-microbiome-research/)).
 
 
-### Selected Honors and Awards
-* First Place, ARISE Webinar Series, ASA Statistics and Data Science in Aging Interest Group, 2025.
-* ICORS-DSSV Travel Award, International Conference on Robust Statistics, 2024.
-* IMS New Researcher Travel Award, Institute of Mathematical Statistics, 2020.
-
-
 ### Selected Professional Service
 
 - **Associate Editor**, *Journal of Data Science*, 2024-present.
