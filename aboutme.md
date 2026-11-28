@@ -46,7 +46,7 @@ title: About me
          
    - _B.S. (2010-2014)_, School of Statistics, Renmin University of China
 
-### Current Funding
+### Selected Funding
 * **NIH/NIA R01** (1R01AG102573), *Uncovering Nonlinear Genetic Architectures in Alzheimer's Disease Cellular Pathogenesis*, Sole PI, 2026–2031 ([CSU News](https://natsci.source.colostate.edu/early-career-csu-statisticians-receive-6m-in-nih-grants-for-alzheimers-and-microbiome-research/)).
 
 ### Selected Honors and Awards
