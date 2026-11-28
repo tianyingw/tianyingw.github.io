@@ -4,7 +4,7 @@ title: Statistical Methodology
 ---
 
 <p align="justify">
-I develop statistical theory and methods for detecting weak signals and characterizing heterogeneous associations. I also work on statistical learning and data fusion with missing variables, measurement error, and differences across study populations.
+I develop statistical theory and methods to detect weak signals and characterize heterogeneous associations. I also work on statistical learning and data fusion with missing variables, measurement error, and differences across study populations.
 </p>
 
 <p align="justify">
