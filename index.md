@@ -19,7 +19,7 @@ Colorado 80523-1877
 
 <!-- [**My CV**](https://www.dropbox.com/sh/tjlmphpz7tybul5/AADbXrHlG6sDT_I_NBxztfU9a?dl=0) -->
 
-I develop statistical methods for trustworthy learning and inference. My work focuses on detecting weak signals, characterizing heterogeneous associations, and combining data across studies in the presence of missing variables and measurement error. My current applications focus on statistical genetics and functional genomics, particularly brain aging and Alzheimer's disease.
+I develop statistical methods for trustworthy learning and inference. My work focuses on detecting weak signals, characterizing heterogeneous associations, and combining data across studies with missing variables and measurement error. My current applications focus on statistical genetics and functional genomics, particularly brain aging and Alzheimer's disease.
 
 **[▶ Watch a 3-minute animated tour of my research program](/ResearchStory.html)** 
 
@@ -53,7 +53,7 @@ I am looking for [2-3 postdoctoral fellows](https://csusystem.wd12.myworkdayjobs
 
 - **March 2026**: Our paper on ["Multi-Group Quadratic Discriminant Analysis via Projection"](https://www.tandfonline.com/doi/full/10.1080/10618600.2026.2653763) was accepted for publication in the **_Journal of Computational and Graphical Statistics_**.
 
-- **January 2026**: Our paper on ["Doubly robust transfer learning under sub-group shift for cohort-level missing indicator covariates"](https://www3.stat.sinica.edu.tw/ss_newpaper/SS-2025-0245_na.pdf) is accepted by **_Statistica Sinica_**.
+- **January 2026**: Our paper on ["Doubly robust transfer learning under sub-group shift for cohort-level missing indicator covariates"](https://www3.stat.sinica.edu.tw/ss_newpaper/SS-2025-0245_na.pdf) was accepted by **_Statistica Sinica_**.
 
 - **December 2025**: Tianying received **_First Place_** in the **_ARISE (Aging Research – Innovations in Statistical Exploration) 2025 Webinar Series_** hosted by the [ASA Statistics and Data Science in Aging (SDSA) group](https://magazine.amstat.org/blog/2026/06/01/sdsa/).
   
