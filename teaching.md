@@ -26,7 +26,9 @@ If you have any questions, comments, or suggestions, you are more than welcome t
   - Undergraduate-level;
   - Simple linear regression, multiple linear regression, etc.
   - [Interactive concept map](https://tianyingw.github.io/Regression_Concept_Map_Modules1-18.html) for student review
-
+  - [Module 18 animation](https://tianyingw.github.io/STAT341_Module18_Beyond_Least_Squares.mp4) on the intuition behind ridge, LASSO, elastic net, trees, and random forests (8:45, silent, with captions)
+    <video controls preload="metadata" playsinline poster="https://tianyingw.github.io/STAT341_Module18_poster.jpg" style="display:block; width:100%; max-width:960px; margin-top:6px" src="https://tianyingw.github.io/STAT341_Module18_Beyond_Least_Squares.mp4"></video>
+    
 - **DSCI 336: Data Graphics and Visualization** (Spring 2026)
   - Undergraduate-level;
   - Data visualization using ggplot and related R packages.
