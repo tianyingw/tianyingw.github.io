@@ -24,11 +24,11 @@ with exactness and dimension-reduction guarantees”</i>.</li>
    
    <li value="38"><ins>Zhao, H.</ins>, Liu, M.<span>&#x2709;</span>, and <b>Wang, T.<span>&#x2709;</span></b> (2026+). <a href="http://arxiv.org/abs/2610.07048"><i>“Data Fusion for Errors-in-Variables”</i></a>.</li>
     
-   <li value="37"><ins>Jiang, R.</ins> and <b>Wang, T.<span>&#x2709;</span></b> (2026+). <i>“Minimax-Optimal Quantile Rank-Score Test Across Multiple Quantiles”</i>.</li>
+   <li value="37"><ins>Jiang, R.</ins> and <b>Wang, T.<span>&#x2709;</span></b> (2026+). <a href="https://arxiv.org/abs/2612.09067"><i>“Minimax-Optimal Quantile Rank-Score Test Across Multiple Quantiles”</i></a>.</li>
 
   <li value="36"><ins>Li, Z.<sup><span>&#9830;</span></sup></ins> and <b>Wang, T.<span>&#x2709;</span></b> (2026+). <a href="http://arxiv.org/abs/2605.15469"><i>“Tree-aggregated regression for compositional data with measurement errors”.</i></a></li> 
   
-  <li value="35"><b>Wang, T.<span>&#x2709;</span></b> (2026+). <a href="https://arxiv.org/abs/2604.25202"><i>“Geometry of tail allocation in conformal prediction intervals”</i></a>.</li>
+  <li value="35"><b>Wang, T.<span>&#x2709;</span></b> (2026+). <a href="https://arxiv.org/abs/2604.25202"><i>“Asymptotic length of conformal prediction intervals under different tail allocations”</i></a>.</li>
     
   <li value="34"><b>Wang, T.<span>&#x2709;</span></b>, Ma, Y., and Wei, Y. (2026+). <a href="https://arxiv.org/abs/2611.02466"><i>“Joint Estimation and Grouping of Quantile Association Curves across Multiple Responses”</i></a>.
     <ul><li>An earlier version received <b>First Place</b> in the <b>ARISE (Aging Research – Innovations in Statistical Exploration) 2025 Webinar Series</b> hosted by the ASA Statistics and Data Science in Aging (SDSA) group</li></ul>
