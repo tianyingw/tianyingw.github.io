@@ -29,6 +29,8 @@ I am looking for [2-3 postdoctoral fellows](https://csusystem.wd12.myworkdayjobs
 
 ### News:
 
+- **December 2026**: Our manuscript on ["Minimax-Optimal Quantile Rank-Score Test Across Multiple Quantiles"](https://arxiv.org/abs/2612.09067) is available on [arXiv](https://arxiv.org/abs/2612.09067).
+
 - **November 2026**: Our manuscript on ["Joint Estimation and Grouping of Quantile Association Curves across Multiple Responses"](https://arxiv.org/abs/2611.02466) is available on [arXiv](https://arxiv.org/abs/2611.02466).
   
 - **October 2026**: Our manuscript on ["Data Fusion for Errors-in-Variables"](http://arxiv.org/abs/2610.07048) is available on [arXiv](http://arxiv.org/abs/2610.07048).
@@ -39,7 +41,7 @@ I am looking for [2-3 postdoctoral fellows](https://csusystem.wd12.myworkdayjobs
   
 - **August 2026**: Tianying received an **NIH/NIA R01** award as PI for the project ["Uncovering Nonlinear Genetic Architectures in Alzheimer’s Disease Cellular Pathogenesis."](https://reporter.nih.gov/search/QK3nqVJutUWPLHNDZHg8rg/project-details/11423977) Featured in [CSU News](https://natsci.source.colostate.edu/early-career-csu-statisticians-receive-6m-in-nih-grants-for-alzheimers-and-microbiome-research/).
 
-- **July 2026**: Our manuscript on ["Geometry of tail allocation in conformal prediction intervals"](https://arxiv.org/abs/2604.25202) is available on [arXiv](https://arxiv.org/abs/2604.25202).
+- **July 2026**: Our manuscript on ["Asymptotic length of conformal prediction intervals under different tail allocations"](https://arxiv.org/abs/2604.25202) is available on [arXiv](https://arxiv.org/abs/2604.25202).
   
 - **May 2026**: Our manuscript on ["Augmented transfer regression learning for completely missing covariates"](https://arxiv.org/abs/2605.04469) is available on [arXiv](https://arxiv.org/abs/2605.04469).
 
