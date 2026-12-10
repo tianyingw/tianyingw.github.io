@@ -29,6 +29,8 @@ I am looking for [2-3 postdoctoral fellows](https://csusystem.wd12.myworkdayjobs
 
 ### News:
 
+- **December 2026**: Our manuscript on ["Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning"](https://arxiv.org/pdf/2612.14326v1) is available on [arXiv](https://arxiv.org/pdf/2612.14326v1).
+  
 - **December 2026**: Our manuscript on ["Minimax-Optimal Quantile Rank-Score Test Across Multiple Quantiles"](https://arxiv.org/abs/2612.09067) is available on [arXiv](https://arxiv.org/abs/2612.09067).
 
 - **November 2026**: Our manuscript on ["Joint Estimation and Grouping of Quantile Association Curves across Multiple Responses"](https://arxiv.org/abs/2611.02466) is available on [arXiv](https://arxiv.org/abs/2611.02466).
