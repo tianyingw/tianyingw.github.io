@@ -18,7 +18,7 @@ I view open science practices as an important way to increase access and partici
 
 ### Selected Papers Under Review
 <ol class="pub-list">
-     <li value="40"> <ins>Wang, Z.</ins>, Guo, Z., <b>Wang, T.<span>&#x2709;</span></b>, and Liu, M.<span>&#x2709;</span> (2026+). <i>“Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning”</i>.</li>
+     <li value="40"> <ins>Wang, Z.</ins>, Guo, Z., <b>Wang, T.<span>&#x2709;</span></b>, and Liu, M.<span>&#x2709;</span> (2026+). <a href="https://arxiv.org/pdf/2612.14326v1"><i>“Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning”</i></a>.</li>
    <li value="39"> <ins>Zhu, E.</ins>, <b>Wang, T.</b>, and Wu, W. (2026+). <i>“A fast simplex algorithm for local quantile regression
 with exactness and dimension-reduction guarantees”</i>.</li>
    
